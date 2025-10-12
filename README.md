@@ -101,9 +101,6 @@ I design, build, and scale **multi-tenant SaaS** platforms end-to-end: robust ba
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=musediqolamilekan&layout=compact)
 ![Streak](https://streak-stats.demolab.com/?user=musediqolamilekan&theme=default)
 
-**Wakatime (if you use it):**  
-[![wakatime](https://wakatime.com/badge/user/<your-wakatime-id>.svg)](https://wakatime.com/@<your-wakatime-id>)
-
 ---
 
 ## 🔗 Contact
