@@ -1,4 +1,4 @@
-# 👋 Hi, I’m **David**  
+# 👋 Hi, I’m **Olamilekan**  
 ### Senior Full-Stack Developer — **PHP (Laravel)** • **JavaScript/TypeScript** • **SaaS & APIs** • **AI Integration**
 
 I design, build, and scale **multi-tenant SaaS** platforms end-to-end: robust backends, polished frontends, observability, CI/CD, and **AI-powered features** (RAG, embeddings, agents, tool-calling). I ship fast, keep things maintainable, and obsess over developer experience and performance.
@@ -7,7 +7,7 @@ I design, build, and scale **multi-tenant SaaS** platforms end-to-end: robust ba
 - 🤖 **Focus:** AI assistants, retrieval pipelines, vector search, function/tool calling
 - 🧭 **Practices:** DDD, Clean Architecture, performance budgets, test pyramids, observability
 - 🤝 **Open to collaborate:** FinTech • HealthTech • Productivity • DevTools
-- 📫 **Email:** **ezekieldavid036@gmail.com**  
+- 📫 **Email:** **musediqolamilekan567@gmail.com**  
   🔗 **LinkedIn:** [olamilekan-musediq-a2b10b234](https://www.linkedin.com/in/olamilekan-musediq-a2b10b234)  
   🧑‍💻 **Upwork:** [Profile](https://www.upwork.com/freelancers/~011819f3fbf1ea071c?mp_source=share)
 
@@ -97,8 +97,6 @@ I design, build, and scale **multi-tenant SaaS** platforms end-to-end: robust ba
 
 ---
 
-## 📊 Optional GitHub Metrics (drop in if you want)
-
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=musediqolamilekan&show_icons=true&theme=default)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=musediqolamilekan&layout=compact)
 ![Streak](https://streak-stats.demolab.com/?user=musediqolamilekan&theme=default)
@@ -109,6 +107,6 @@ I design, build, and scale **multi-tenant SaaS** platforms end-to-end: robust ba
 ---
 
 ## 🔗 Contact
-- ✉️ **Email:** **ezekieldavid036@gmail.com**  
+- ✉️ **Email:** **musediqolamilekan567@gmail.com**  
 - 💼 **LinkedIn:** [olamilekan-musediq-a2b10b234](https://www.linkedin.com/in/olamilekan-musediq-a2b10b234)  
 - 🧑‍💻 **Upwork:** [upwork.com/freelancers/~011819f3fbf1ea071c](https://www.upwork.com/freelancers/~011819f3fbf1ea071c?mp_source=share)
