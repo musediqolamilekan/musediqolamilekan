@@ -5,9 +5,13 @@
 
 ### AI Researcher & Systems Engineer
 
-**Reliable AI Systems · Uncertainty Quantification · Hallucination Detection · Agentic Systems · Distributed Systems**
+**Understanding AI. Studying Reliability. Building Intelligent Systems.**
 
-[LinkedIn](https://linkedin.com) · [Widgion](https://widgion.com) · [Upwork](https://upwork.com) · [Email](mailto:musediqolamilekan567@gmail.com)
+[LinkedIn](https://linkedin.com) · [GitHub](https://github.com) · [Email](mailto:musediqolamilekan567@gmail.com)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=blue)
 
 </div>
 
@@ -15,173 +19,113 @@
 
 ## About Me
 
-I am an **AI Researcher and Systems Engineer** interested in understanding, building and improving reliable AI systems, particularly large language models and autonomous AI agents.
+I am an **AI Researcher and Systems Engineer** interested in understanding how intelligent systems work, why they fail, and how to make them more reliable.
 
-My research interests centre on how models represent uncertainty, how unreliable outputs can be detected, and how reasoning systems can become more dependable through evaluation, verification and controlled execution.
+My interests span large language models, uncertainty quantification, hallucination detection, AI agents and verifiable reasoning.
 
-My current research focuses on **Out-of-Distribution Hallucination Detection**, investigating whether internal model representations and token-level uncertainty signals can be combined to identify unreliable outputs under distribution shifts.
+I am particularly interested in the internal behaviour of language models: how uncertainty is represented, whether hidden model states can reveal unreliable outputs, and how these signals can be used to improve the reliability of AI systems.
 
-Alongside my research interests, I bring over five years of software and systems engineering experience, building production AI applications, multi-tenant RAG architectures, agent orchestration pipelines and distributed backend systems.
+My current research focuses on **Out-of-Distribution Hallucination Detection with Internal Representations and Token-Level Uncertainty**.
 
-I approach AI from both the model and systems perspectives: studying model behaviour while building the infrastructure required to evaluate and deploy reliable AI applications.
+Beyond research, I enjoy designing and engineering AI systems, experimenting with new architectures, building agentic workflows and solving challenging systems problems.
+
+I believe meaningful progress in AI requires more than building models that produce impressive outputs. It requires understanding their behaviour, testing their limits and developing methods that make their outputs more dependable.
 
 ---
 
 ## Research Interests
 
-| Research Area | Focus |
-|---|---|
-| **Uncertainty Quantification** | Token-level entropy, logit margins, hidden-state representations, confidence estimation and uncertainty calibration. |
-| **Hallucination Detection** | Detecting factual errors and unreliable outputs, particularly under out-of-distribution conditions. |
-| **AI Reliability & Safety** | Selective prediction, calibrated abstention, confidence estimation and reliable model behaviour. |
-| **Agent Reasoning & Verification** | Agent planning, tool use, execution validation, error recovery and deterministic verification. |
-| **Reinforcement Learning with Verifiable Rewards** | GRPO, reward design and deterministic evaluation using compilers, tests and structured verifiers. |
-| **Adaptive Inference** | Uncertainty-guided reasoning, test-time compute allocation and adaptive verification. |
-| **Retrieval-Augmented Generation** | Hybrid retrieval, cross-encoder reranking, evidence relevance and selective answering. |
+- **Uncertainty Quantification:** Understanding how uncertainty emerges in language models and how it can be measured using token probabilities, entropy, logit margins and internal representations.
+
+- **Hallucination Detection:** Developing methods to identify unreliable model outputs, particularly under out-of-distribution conditions.
+
+- **AI Reliability & Safety:** Studying calibrated confidence, selective prediction, abstention and mechanisms for reducing unreliable AI behaviour.
+
+- **AI Agents:** Researching agent reasoning, planning, tool use, memory, autonomous execution and failure recovery.
+
+- **Verifiable Reasoning:** Exploring methods for validating AI-generated outputs through deterministic execution, structured feedback and external verification.
+
+- **Reinforcement Learning:** Interested in reinforcement learning for language models, including RLVR, GRPO and verifiable reward mechanisms.
+
+- **Adaptive Inference:** Investigating uncertainty-guided reasoning and dynamic allocation of test-time computation.
 
 ---
 
 ## Current Research
 
-### Out-of-Distribution Hallucination Detection with Internal Representations and Token-Level Uncertainty
+### Out-of-Distribution Hallucination Detection
 
-**Research Domain:** Reliable AI Systems  
-**Specialisation:** Uncertainty Quantification and Hallucination Detection  
-**Approach:** Mathematical Modelling · Algorithm Development · Empirical Evaluation
+**Research focus:** Internal Representations + Token-Level Uncertainty
 
-I am investigating whether internal representations and token-level predictive uncertainty provide complementary signals for detecting hallucinations when language models encounter unfamiliar questions, domains or contexts.
+Investigating whether a language model's internal representations contain signals that can help identify hallucinations and unreliable outputs, especially when the model encounters unfamiliar questions, domains or contexts.
 
-**Research directions:**
+Areas of investigation:
 
-- Token-level Shannon entropy and entropy distribution statistics.
-- Top-1 and top-2 logit probability margins.
-- Hidden-state representations from selected transformer layers.
-- Representation normalisation and uncertainty estimation.
-- Fusion methods for combining internal and output-distribution signals.
-- Out-of-distribution evaluation and cross-domain generalisation.
+- Token-level Shannon entropy.
+- Logit probability margins.
+- Transformer hidden-state representations.
+- Layer-wise representation analysis.
+- Uncertainty feature extraction and fusion.
+- OOD detection and cross-domain generalisation.
+- Calibration and selective prediction.
 
-**Central Research Question**
+**Research question:**
 
 Can combining internal representations and token-level uncertainty improve the detection of out-of-distribution hallucinations beyond conventional uncertainty-based methods?
-
-**Evaluation Criteria**
-
-`AUROC` · `AUPRC` · `FPR@95%TPR` · `Calibration` · `Detection Latency` · `Cross-Domain Generalisation`
-
-**Research Repository:** [`hallucination-circuit-breaker`](#)
-
-*Status: Research and experimental development.*
 
 ---
 
 ## Research Projects
 
-| Project | Research Area | Research Focus |
-|---|---|---|
-| **hallucination-circuit-breaker** | OOD Hallucination Detection | Internal representation probing, token-level uncertainty and hybrid hallucination detection. |
-| **calibrated-rag-bench** | RAG Reliability | Selective prediction, retrieval confidence and abstention on answerable and unanswerable questions. |
-| **rlvr-patch-reasoner** | Verifiable Reasoning | Reinforcement learning with deterministic code execution and test-based reward verification. |
-| **adaptive-compute-verifier** | Adaptive Inference | Uncertainty-guided reasoning, additional inference computation and deterministic output verification. |
-
-*These projects represent research directions and experimental work. Experimental claims and performance results will be reported when validated.*
+| Project | Description |
+|---|---|
+| `hallucination-circuit-breaker` | Research into internal representation probing and token-level uncertainty for OOD hallucination detection. |
+| `calibrated-rag-bench` | Experiments on uncertainty estimation, retrieval confidence and selective prediction in RAG systems. |
+| `rlvr-patch-reasoner` | Exploring verifiable reasoning through reinforcement learning and deterministic code execution. |
+| `adaptive-compute-verifier` | Investigating uncertainty-guided inference and adaptive verification for language models. |
 
 ---
 
-## Production Systems & Engineering Experience
+## Technical Interests & Tools
 
-### [Widgion](https://widgion.com)
-**Co-Founder & Lead AI Architect** · Multi-Tenant AI Customer Support Platform
+**AI & Machine Learning**
 
-Co-architected and built a multi-tenant AI customer support and workflow platform serving over **100 businesses**.
+`Python` · `PyTorch` · `Hugging Face` · `Scikit-learn` · `Transformers` · `TRL`
 
-**Key Contributions**
+**LLM Research**
 
-- Designed the core backend architecture and tenant-isolated data access.
-- Built asynchronous website crawling, document ingestion and RAG pipelines.
-- Implemented hybrid retrieval, vector search and cross-encoder reranking.
-- Developed confidence-gated response workflows and human escalation mechanisms.
-- Built stateful tool-calling workflows for external APIs and business operations.
-- Integrated WhatsApp, Facebook Messenger, Instagram, Slack, Zapier and other business services.
-- Developed scalable APIs and background processing infrastructure.
+`Hidden-State Analysis` · `Logit Analysis` · `Token Entropy` · `Uncertainty Estimation` · `Calibration` · `LLM Evaluation`
 
-**Technologies:** `Python` `FastAPI` `Qdrant` `PostgreSQL` `Redis` `Celery` `LangGraph` `Next.js` `Laravel`
+**AI Agents & Retrieval**
 
-### Xargis — Autonomous Software Reliability Engineering Agent
-**Creator & Systems Architect**
-
-Building an autonomous software reliability engineering system for incident diagnosis, root-cause analysis and code repair.
-
-**Engineering Focus**
-
-- Automated incident investigation and log analysis.
-- Dependency mapping and AST-based code analysis.
-- Root-cause discovery across interconnected components.
-- Tool-assisted code modification and repair.
-- Sandboxed execution and automated patch validation.
-- Agent orchestration and structured execution workflows.
-
-**Technologies:** `Python` `LangGraph` `MCP` `Docker` `PostgreSQL` `OpenTelemetry`
-
-### Network Intrusion Detection System (NIDS)
-**Systems & Machine Learning Engineer**
-
-Developed a network traffic monitoring and anomaly detection system using statistical machine learning techniques.
-
-**Engineering Focus**
-
-- Network packet capture and traffic processing.
-- Feature extraction and anomaly detection.
-- Machine learning-based traffic classification.
-- Integration with security monitoring and alerting systems.
-
-**Technologies:** `Python` `Scikit-learn` `C++` `Linux`
-
----
-
-## Technical Skills
-
-**Machine Learning & Deep Learning**
-
-`Python` `PyTorch` `Hugging Face Transformers` `Scikit-learn` `PEFT` `QLoRA` `TRL`
-
-**LLM Research & Evaluation**
-
-`Hidden-State Analysis` `Logit Analysis` `Token Entropy` `Uncertainty Estimation` `Calibration` `AUROC` `AUPRC` `LLM Evaluation`
-
-**AI Agents & Retrieval Systems**
-
-`LangGraph` `OpenAI Agents SDK` `MCP` `RAG` `Qdrant` `pgvector` `BM25` `Cross-Encoder Reranking` `Tool Calling`
+`LangGraph` · `OpenAI Agents SDK` · `MCP` · `RAG` · `Qdrant` · `pgvector` · `BM25` · `Cross-Encoders`
 
 **Reinforcement Learning & Verification**
 
-`GRPO` `SFT` `DPO` `AST Analysis` `Sandboxed Execution` `Unit Testing` `Deterministic Verification`
+`GRPO` · `SFT` · `DPO` · `PEFT` · `QLoRA` · `AST Analysis` · `Sandboxed Execution`
 
-**Systems & Infrastructure**
+**Systems Engineering**
 
-`FastAPI` `Go` `Node.js` `TypeScript` `PostgreSQL` `Redis` `Celery` `Docker` `Linux` `AWS` `Next.js`
+`FastAPI` · `Go` · `Node.js` · `TypeScript` · `PostgreSQL` · `Redis` · `Docker` · `Linux` · `AWS`
 
 ---
 
-## Research Philosophy
+## Beyond Research
 
-I am interested in research that connects mathematical ideas with working systems.
+I enjoy:
 
-I want to understand why AI systems fail, identify measurable signals of unreliable behaviour, and develop methods that make models and autonomous agents more dependable.
-
-I value:
-
-- Rigorous experimentation over unsupported claims.
-- Mathematical reasoning and algorithmic contributions.
-- Reproducible research and transparent evaluation.
-- Open-source collaboration and knowledge sharing.
-- Practical systems that can be tested beyond controlled demonstrations.
-
-**Research Interests:** Reliable AI · LLM Uncertainty · Hallucination Detection · AI Agents · Verifiable Reasoning · Distributed Systems
+- Reading research papers and understanding the mathematics behind new methods.
+- Reproducing experiments and testing published research claims.
+- Building open-source AI tools and experimental systems.
+- Exploring how research ideas translate into practical applications.
+- Working at the intersection of AI, software engineering and distributed systems.
 
 ---
 
 <div align="center">
 
-**Building reliable AI systems through research, experimentation and engineering.**
+### Research. Experiment. Build. Repeat.
+
+*Interested in reliable AI, intelligent agents and the science behind language models.*
 
 </div>
