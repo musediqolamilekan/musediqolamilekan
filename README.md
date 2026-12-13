@@ -1,13 +1,17 @@
 <div align="center">
 
-# 👋 Hi, I'm **Olamilekan Musediq**
+<!-- Dynamic Typing SVG Header -->
+<a href="https://widgion.com">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
 
-### Senior AI Systems & Backend Engineer
 **Agentic Workflows • Production RAG • Distributed Systems • Multi-Tenant SaaS**
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/olamilekan-musediq-a2b10b234)
-[![Website](https://shields.io)](https://widgion.com)
-[![Upwork](https://shields.io)](https://www.upwork.com/freelancers/~011819f3fbf1ea071c)
+<br/>
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Widgion](https://shields.io)](https://widgion.com)
+[![Upwork](https://shields.io)](https://upwork.com)
 [![Email](https://shields.io)](mailto:musediqolamilekan567@gmail.com)
 
 </div>
@@ -15,25 +19,45 @@
 ---
 
 ### 🧠 Engineering Philosophy
-I architect and ship **production-grade AI systems** built around deterministic safety, observability, and high-concurrency backend infrastructure. Generating an LLM response is the easy part; engineering **tenant-isolated retrieval, multi-signal confidence gating, blast-radius guardrails, and sub-second APIs** is what makes AI reliable in production.
 
-- 🔭 **Building:** [**Widgion**](https://widgion.com) (Multi-tenant AI support & workflow SaaS serving 100+ businesses) & **Xargis** (Autonomous Software Reliability Engineering platform).
-- ⚙️ **Core Focus:** Stateful Agent Orchestration, Hybrid RAG + Reranking, AST Code Intelligence, and LLM Evals/Tracing.
-- 🏗️ **Architecture:** Clean Architecture, Event-Driven Pipelines, Multi-Tenancy, and Deterministic Guardrails.
+> *"Generating a response from an LLM is the easy part. Building the retrieval pipelines, confidence gates, blast-radius guardrails, and sub-second infrastructure that make it trustworthy in production is the real engineering."*
+
+- 🔭 **Currently Architecting:** [**Widgion**](https://widgion.com) (Multi-tenant AI support & workflow SaaS serving 100+ businesses) & **Xargis** (Autonomous Software Reliability Engineering platform).
+- ⚙️ **Core Focus:** Stateful Agent Orchestration, Hybrid RAG + Cross-Encoder Reranking, AST Code Intelligence, and Automated LLM Evals.
+- 🛡️ **Production Standards:** Tenant-isolated vector retrieval, multi-signal abstention gates, OpenTelemetry tracing, and deterministic fallbacks.
 
 ---
 
-### 🚀 Featured Production Systems
+### 🏗️ Production Architecture & Selected Systems
 
-| System | Role & Architecture | Core Stack |
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                        PRODUCTION AI CONTROL PLANE                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│  [Ingestion]  Async Crawlers + Sitemap Sync + Semantic Document Chunking    │
+│       │                                                                     │
+│       ▼                                                                     │
+│  [Retrieval]  Tenant-Scoped Qdrant + BM25 Hybrid Search + Cross-Encoder     │
+│       │                                                                     │
+│       ▼                                                                     │
+│  [Guardrails] Top-k Relevance Gap Gate ──(Low Confidence)──▶ Human Handoff  │
+│       │ (High Confidence)                                                   │
+│       ▼                                                                     │
+│  [Execution]  Stateful LangGraph / MCP Tool Calling + OTel Observability    │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+| System | Engineering Scope & Architecture | Production Stack |
 | :--- | :--- | :--- |
-| **[Widgion](https://widgion.com)**<br>*Multi-Tenant AI Support & Workflow SaaS* | Co-Founder & Lead AI/Backend Architect. Built async recursive web crawlers, tenant-isolated vector retrieval, cross-encoder reranking with **multi-signal confidence gates**, and deterministic human-handoff pipelines across 8+ omnichannel webhooks. | `Python` `FastAPI` `Qdrant` `Redis` `Celery` `Laravel` `Next.js` |
-| **Xargis (ASRE)**<br>*Autonomous Software Reliability Platform* | Architected an autonomous incident-response engine featuring **AST dependency & blast-radius mapping**, multi-hop root-cause log correlation, digital-twin sandbox verification, and 3-tier repair memory with auto-rollback. | `Python` `LangGraph` `MCP` `Docker` `PostgreSQL` `OpenTelemetry` |
-| **NIDS Engine**<br>*ML Network Intrusion Detection* | Built a real-time packet capture and network traffic anomaly detection pipeline integrated with SIEM alerting. | `Python` `Scikit-Learn` `C++` `Linux` |
+| **[Widgion](https://widgion.com)**<br>*Multi-Tenant AI Support SaaS* | **Co-Founder & Lead AI/Backend Architect.** Engineered recursive web crawlers, strict tenant-isolated vector retrieval, cross-encoder reranking with **multi-signal confidence gates**, and deterministic human-handoff pipelines across 8+ omnichannel webhooks. | `Python` `FastAPI` `Qdrant` `Redis` `Celery` `Laravel` `Next.js` |
+| **Xargis (ASRE)**<br>*Autonomous SRE Platform* | **Creator & Architect.** Built an autonomous incident-response engine featuring **AST dependency & blast-radius mapping**, multi-hop root-cause log correlation, digital-twin sandbox verification, and 3-tier repair memory with auto-rollback. | `Python` `LangGraph` `MCP` `Docker` `PostgreSQL` `OpenTelemetry` |
+| **[NIDS Engine](https://github.com)**<br>*ML Network Intrusion Detection* | **Systems & ML Engineer.** Developed a real-time packet capture and network traffic anomaly detection pipeline integrated with SIEM alerting. | `Python` `Scikit-Learn` `C++` `Linux` |
 
 ---
 
 ### 🛠️ Technical Arsenal
+
+<div align="center">
 
 #### 🤖 AI Orchestration, Retrieval & Evals
 ![Python](https://shields.io)
@@ -48,7 +72,7 @@ I architect and ship **production-grade AI systems** built around deterministic 
 ![FastAPI](https://shields.io)
 ![Go](https://shields.io)
 ![Node.js](https://shields.io)
-![PHP](https://shields.io)
+![Laravel](https://shields.io)
 ![PostgreSQL](https://shields.io)
 ![Redis](https://shields.io)
 ![Celery](https://shields.io)
@@ -67,13 +91,15 @@ I architect and ship **production-grade AI systems** built around deterministic 
 ![React](https://shields.io)
 ![TailwindCSS](https://shields.io)
 
+</div>
+
 ---
 
-### 📊 GitHub Telemetry
+### 📊 GitHub Activity & Telemetry
 
 <div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
+  <img height="170em" src="https://vercel.app" />
+  <img height="170em" src="https://vercel.app" />
 </div>
 
 <div align="center">
